@@ -56,7 +56,5 @@ public ResponseEntity<MessageResponse>deleteComment(@PathVariable Long commentId
 public ResponseEntity<Comments> getCommentByissueId(@PathVariable Long issueId){
 	List<Comments> comments=commentService.findCommentByIssueId(issueId);
 	return new ResponseEntity<>(HttpStatus.OK);
-}
-			
-			
+}					
 }

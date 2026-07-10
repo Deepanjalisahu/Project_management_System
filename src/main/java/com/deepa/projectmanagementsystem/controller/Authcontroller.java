@@ -38,38 +38,6 @@ public class Authcontroller {
     @Autowired
     private SubscriptionService subscriptionservice;
 
-    // @PostMapping("/signup")
-    // public ResponseEntity<User> createUserHandler(@RequestBody User user) throws Exception {
-    //     User isUserExits = userrepository.findByEmail(user.getEmail());
-
-    //     if (isUserExits != null) {
-    //         throw new Exception("Email already exist with another account");
-
-    //     }
-    //     User createdUser = new User();
-    //     createdUser.setPassword(passwordEncoder.encode(user.getPassword()));
-    //     createdUser.setEmail(user.getEmail());
-    //     createdUser.setFullName(user.getFullName());
-
-    //     User savedUser = userrepository.save(createdUser);
-
-    //    //createdUser.setProjectSize(user.getProjectSize() != null ? user.getProjectSize() : 5);
-
-
-    //    subscriptionservice.createSubscription(savedUser);
-        
-    //     Authentication authentication = new UsernamePasswordAuthenticationToken(user.getEmail(), user.getPassword());
-
-    //     SecurityContextHolder.getContext().setAuthentication(authentication);
-
-    //     String jwt = JwtProvider.generateToken(authentication);
-
-    //     AuthResponse res = new AuthResponse();
-    //     res.setMessage("signup success");
-    //     res.setJwt(jwt);
-
-    //     return new ResponseEntity<>(savedUser, HttpStatus.CREATED);
-    // }
 
     @PostMapping("/signup")
 public ResponseEntity<AuthResponse> createUserHandler(@RequestBody User user) throws Exception {

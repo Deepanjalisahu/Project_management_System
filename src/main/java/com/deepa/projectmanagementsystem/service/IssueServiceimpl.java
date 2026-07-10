@@ -40,13 +40,13 @@ public class IssueServiceimpl implements IssueService{
 
 	@Override
 	public Issue createIssue(IssueRequest issueRequest, User user) throws Exception {
-		Project project=projectService.getProjectById(issueRequest.getProjectid());
+		Project project=projectService.getProjectById(issueRequest.getProjectId());
 		Issue issue =new Issue();
 		issue.setTitle(issueRequest.getTitle());
 		issue.setDescription(issueRequest.getDescription());
 		issue.setStatus(issueRequest.getStatus());
 		issue.setPriority(issueRequest.getPriority());
-		issue.setProjectID(issueRequest.getProjectid());
+		issue.setProjectID(issueRequest.getProjectId());
 		issue.setDueDate(issueRequest.getDueDate());
 		
 		issue.setProject(project);
@@ -75,14 +75,5 @@ public class IssueServiceimpl implements IssueService{
 		issue.setStatus(status);
 		return issueRepository.save(issue);
 	}
-
-	@Override
-	public Issue createIssue(IssueRequest issue, Long long1) throws Exception {
-		// TODO Auto-generated method stub
-		return null;
-	}
-
-	
-
 
 }

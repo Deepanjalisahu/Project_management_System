@@ -24,8 +24,6 @@ public class UserController {
     @Autowired
     private UserService userservice;
 
-
-    
     @GetMapping("/profile")
     public ResponseEntity<User> getUserProfile(@RequestHeader("Authorization") String jwt) throws Exception{
 

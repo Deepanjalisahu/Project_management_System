@@ -22,6 +22,10 @@ public class Issue {
 
     private String status;
 
+     @ManyToOne
+    @JoinColumn(name = "project_id", nullable = false)
+    private Project project;
+
     private Long projectID;
 
     private String priority;
@@ -34,10 +38,7 @@ public class Issue {
     @ManyToOne
     private User assignee;
 
-    @JsonIgnore
-    @ManyToOne
-    private Project project;
-
+  
     @JsonIgnore
     @OneToMany(mappedBy = "issue", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Comments> comments = new ArrayList<>();

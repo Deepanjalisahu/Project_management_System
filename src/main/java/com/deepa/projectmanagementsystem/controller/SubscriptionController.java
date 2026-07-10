@@ -41,7 +41,6 @@ public class SubscriptionController {
 		return new ResponseEntity<>(subscription,HttpStatus.OK);
 		
 	}
-	
 
 	@PatchMapping("/upgrade")
 	public ResponseEntity<Subscription> UpgradeSubScription(
